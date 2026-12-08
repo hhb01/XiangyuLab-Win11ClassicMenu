@@ -1,4 +1,4 @@
-﻿# 把 Codex 生成的圖示（白底）轉成透明背景 PNG 與多尺寸 .ico
+﻿# 把圖示原圖（白底）轉成透明背景 PNG 與多尺寸 .ico
 param(
     [string]$Source = "$PSScriptRoot\..\assets\icon_source.png",
     [string]$OutDir = "$PSScriptRoot\..\assets"

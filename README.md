@@ -82,8 +82,6 @@ Windows 用「功能旗標」（Feature Management）分批推出新功能：新
 - **執行階段**：呼叫 `ntdll!RtlSetFeatureConfigurations`，立即生效。
 - **開機設定**：寫入 `HKLM\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8\<混淆後的編號>`，重新開機後由 Windows 載入，永久保存。
 
-效果與 [ViVeTool](https://github.com/thebookisclosed/ViVe) 的 `/disable` 相同，但這是獨立實作（只參考公開的資料結構），不需要另外下載 ViVeTool。
-
 ## 注意事項
 - 這不是微軟官方支援的方法，之後的 Windows 更新可能讓它失效。若失效，歡迎開 Issue 回報。
 - 機碼寫在「目前使用者」底下。如果你用一般帳號、UAC 輸入的是**另一個**管理員帳號，機碼會寫到那個管理員帳號。請用要改選單的那個帳號（需具管理員權限）執行。
@@ -104,8 +102,6 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 | `src/Program.cs` | 進入點與指令列 |
 | `tools/make-icon.ps1` | 把圖示原圖去背並轉成多尺寸 `.ico` |
 | `tools/test-all.ps1` | 完整功能測試（以系統管理員執行，共 13 項） |
-
-圖示原圖由 Codex 生成。
 
 ## 授權
 [MIT License](LICENSE)
